@@ -1,0 +1,6 @@
+{
+  "name": "ANJU BABY AI Assistant",
+  "description": "A flirty and smart voice-to-voice AI assistant named Anju Baby, built with Gemini Live API.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["voice_interaction", "tool_use"]
+}

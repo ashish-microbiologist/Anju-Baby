@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-pink: #ff2d7a;
+  --color-brand-purple: #6c22bd;
+  --color-bg-dark: #050505;
+  
+  --font-serif: "Georgia", serif;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-dark text-white font-sans;
+  }
+}
